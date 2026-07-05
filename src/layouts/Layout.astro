@@ -9,22 +9,34 @@ const { title = "Alok's Tools" } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
   </head>
-  <body class="font-sans">
-    <header class="px-5 py-6 md:py-8">
-      <nav class="max-w-3xl mx-auto flex items-center justify-between gap-4">
-        <a href="/" class="font-serif text-base font-medium tracking-tight transition-opacity hover:opacity-70" style="color: var(--color-heading)">Alok's Tools</a>
-        <a href="https://alokray.com" class="text-xs font-sans uppercase tracking-widest text-stone-400 hover:text-stone-700 transition-colors">&larr; Back to alokray.com</a>
-      </nav>
-    </header>
+  <body class="font-sans min-h-screen grain relative">
+    <div class="relative z-10">
+      <header class="px-6 py-8">
+        <nav class="max-w-4xl mx-auto flex items-center justify-between gap-4">
+          <a href="/" class="font-serif text-lg font-medium tracking-tight text-stone-100 hover:opacity-70 transition-opacity">
+            Alok's Tools
+          </a>
+          <a href="https://alokray.com" class="text-xs font-sans uppercase tracking-widest text-stone-500 hover:text-stone-300 transition-colors">
+            &larr; alokray.com
+          </a>
+        </nav>
+      </header>
 
-    <main class="max-w-3xl mx-auto px-5">
-      <slot />
-    </main>
+      <main class="max-w-4xl mx-auto px-6">
+        <slot />
+      </main>
+
+      <footer class="max-w-4xl mx-auto px-6 py-16 mt-12 border-t border-stone-800">
+        <p class="text-xs text-stone-600 font-sans">
+          Built and maintained by Alok. Part of <a href="https://alokray.com" class="link">alokray.com</a>.
+        </p>
+      </footer>
+    </div>
   </body>
 </html>
